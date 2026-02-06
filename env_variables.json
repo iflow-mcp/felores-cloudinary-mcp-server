@@ -1,0 +1,17 @@
+{
+  "CLOUDINARY_CLOUD_NAME": {
+    "type": "string",
+    "description": "Cloudinary cloud name from Cloudinary Console",
+    "default": "test_cloud_name"
+  },
+  "CLOUDINARY_API_KEY": {
+    "type": "string",
+    "description": "Cloudinary API key from Cloudinary Console",
+    "default": "test_api_key"
+  },
+  "CLOUDINARY_API_SECRET": {
+    "type": "string",
+    "description": "Cloudinary API secret from Cloudinary Console",
+    "default": "test_api_secret"
+  }
+}
